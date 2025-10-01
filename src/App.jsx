@@ -3,8 +3,13 @@ import Nav from "./components/Nav";
 import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ContactPage from "./pages/ContactPage";
+import PostDetailPage from "./pages/PostDetailPage";
 
 export default function App() {
+
+
+
+  
   return (
     <>
       <Nav />
@@ -14,6 +19,7 @@ export default function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="*" element={<Navigate to="/" />} />
+          <Route path="/posts/:id" element={<PostDetailPage />} />;
         </Routes>
       </main>
     </>
